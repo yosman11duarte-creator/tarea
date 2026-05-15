@@ -1,0 +1,28 @@
+{
+    varint estacionamiento = {
+        {0, 1, 0, 1},
+        {1, 0, 0, 0},
+        {0, 0, 1, 1},
+        {1, 1, 0, 0},
+        {0, 1, 1, 0}
+    };
+
+    varint fila;
+    varint columna;
+
+    read(fila);
+    read(columna);
+
+          reviso los rangos 
+    if (fila >= 0 AND fila < 5 AND columna >= 0 AND columna < 4) {
+        
+        if (estacionamiento[fila][columna] == 0) {
+            print(0); 
+        } else {
+            print(1); 
+        }
+
+    } else {
+        print(-1);
+    }
+}
